@@ -14,8 +14,8 @@ points_list = [
 
     # Add more points here
 
-    # [ latitude, longitude, "description" ],
-    # [ latitude, longitude, "description" ],
+     [ 53.47696322391152, -2.2297612264418962 "Manchester Piccadilly"],
+     [ 53.46464803356164, -2.2868016346331848 "O2 Victoria Warehouse Manchester" ],
 ]
 
 def get_points():
