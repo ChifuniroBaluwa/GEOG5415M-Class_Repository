@@ -14,8 +14,8 @@ points_list = [
 
     # Add more points here
 
-    # [ latitude, longitude, "description" ],
-    # [ latitude, longitude, "description" ],
+     [ 53.818726, -1.560450, "Chifu's home" ],
+     [ 53.817433, -1.558519, "Leeds city academy" ],
 ]
 
 def get_points():
