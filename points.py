@@ -16,6 +16,12 @@ points_list = [
 
      [ 53.476963, -2.229765, "Manchester Piccadilly"],
      [ 53.464643, -2.286801, "O2 Victoria Warehouse Manchester" ],
+     [ 53.792125572338215, -1.539759638196141, "The Tetley" ],
+     [ 53.80010498914858, -1.5406602241317697, "The Grand Theatre & Opera House" ],
+    [ 53.95526725873658, -1.078316897953191, "York Castle Museum" ],
+    [ 37.851632607772046, 15.28588276276153, "Amazing holiday" ],
+    [ 48.8584, 2.2945, "Eiffel Tower" ],
+    [ 53.7956, -1.5480, "Leeds Train Station" ],
 ]
 
 def get_points():
